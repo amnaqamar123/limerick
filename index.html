@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>limerick</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .main {
+            height: auto;
+            width: 100%;
+
+
+        }
+
+        .nav-bar {
+            height: 100px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 20% 20% 20% 20% 15%;
+            grid-template-rows: 100px 100px 100px 100px 100px;
+
+        }
+
+
+
+        .box1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .box5 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+
+
+        }
+
+        .img {
+            height: 50%;
+            width: 60%;
+        }
+
+        #icon {
+            font-size: 15px;
+            color: black;
+            transition: all 0.5s linear;
+            cursor: pointer;
+            margin-left: 5%;
+        }
+
+        #icon-1 {
+            font-size: 15px;
+            color: black;
+            transition: all 0.5s linear;
+            cursor: pointer;
+        }
+
+        #icon:hover {
+            color: rgb(255, 66, 124);
+        }
+
+        .section {
+            height: auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-rows: 300px 300px 300px 300px;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-rows: 300px 300px 300px 300px;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-rows: 300px 300px 300px 300px;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-rows: 300px 300px 300px 300px;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-rows: 300px 300px 300px 300px;
+        }
+
+
+
+        .bx1 {
+            grid-column: 1/3;
+            grid-row: 1/3;
+            position: relative;
+        }
+
+        .div1 {
+            height: 600px;
+            width: 100%;
+            background-color: transparent;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .div2 {
+            height: auto;
+            width: 70%;
+            margin: auto;
+            margin-top: 240px;
+        }
+
+        .div3 {
+            height: auto;
+            width: 100%;
+        }
+
+        .div3>h1 {
+            font-size: 70px;
+            width: 900;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: white;
+            transition: all 0.5s linear;
+            cursor: pointer;
+        }
+
+        .div3>h1:hover {
+            color: rgb(255, 66, 124);
+        }
+
+        .image {
+            height: 100%;
+            width: 100%;
+            transition: all 0.5s linear;
+        }
+
+        .image3,
+        .image-3 {
+            height: 100%;
+            width: 100%;
+            transition: all 0.5s linear;
+        }
+
+        .bx8 {
+            grid-column: 3/5;
+        }
+
+        .bx9 {
+            grid-column: 1/3;
+        }
+
+        .bx12 {
+            grid-column: 1/3;
+        }
+
+        .button {
+            height: 60px;
+            width: 40%;
+            background-color: rgb(255, 66, 124);
+            color: white;
+            border-radius: 60px;
+            font-size: 15px;
+            font-weight: 700;
+            border: none;
+            margin-top: 30px;
+            transition: all 0.5s linear;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background-color: transparent;
+            border: solid rgb(255, 66, 124);
+            color: rgb(255, 66, 124);
+        }
+
+        .button1 {
+            height: 60px;
+            width: 60%;
+            color: white;
+            border-radius: 60px;
+            font-size: 15px;
+            font-weight: 700;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+            background: linear-gradient(to left, rgb(209, 141, 255), rgb(249, 142, 248));
+        }
+
+        .button1:hover {
+            background: linear-gradient(to right, rgb(209, 141, 255), rgb(249, 142, 248));
+
+        }
+
+        .div4 {
+            height: 350px;
+            width: 5%;
+            border-right: 1px solid gray;
+            position: absolute;
+            bottom: 20px;
+            left: 5%;
+        }
+
+        .div5 {
+            width: 60%;
+            border: 1px solid gray;
+            position: absolute;
+            bottom: 50px;
+            left: 3%;
+        }
+
+        .div6 {
+            width: 60%;
+            border: 1px solid gray;
+            position: absolute;
+            top: 60px;
+            right: 3%;
+        }
+
+        .div7 {
+            height: 350px;
+            border: 1px solid gray;
+            position: absolute;
+            top: 20px;
+            right: 10%;
+        }
+
+        .bx3 {
+            position: relative;
+        }
+
+        .bx7 {
+            position: relative;
+        }
+
+        .bx11 {
+            position: relative;
+        }
+
+        .bx2 {
+            position: relative;
+        }
+
+        .bx4,
+        .bx5,
+        .bx6,
+        .bx10,
+        .bx13,
+        .bx8,
+        .bx9 {
+            position: relative;
+        }
+
+        .bx14 {
+            position: relative;
+        }
+
+        .bx12 {
+            position: relative;
+        }
+
+        .boxes {
+            overflow: hidden;
+            transition: all 0.5s linear;
+        }
+
+        .image:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .image-1 {
+            height: 100%;
+            width: 100%;
+            transition: all 0.5s linear;
+        }
+
+        .bx2:hover {
+            .image2 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx3:hover {
+            .image3 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx4:hover {
+            .image3 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx5:hover {
+            .image3 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx6:hover {
+            .image3 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx10:hover {
+            .image3 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx13:hover {
+            .image3 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx8:hover {
+            .image-3 {
+                transform: scale(1.1) rotate(2deg);
+            }
+        }
+
+        .bx9:hover {
+            .image-3 {
+                transform: scale(1.1) rotate(2deg);
+            }
+        }
+
+        .bx1:hover {
+            .image-1 {
+                transform: scale(1.1) rotate(5deg);
+            }
+        }
+
+        .bx12div1 {
+            height: 260px;
+            width: 87%;
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            background-color: rgba(241, 231, 231, 0.858);
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .bx12div2 {
+            height: auto;
+            width: 100%;
+        }
+
+        .bx12div3 {
+            height: auto;
+            width: 100%;
+            margin-top: 20px;
+            display: flex;
+            justify-content: end;
+        }
+
+        .bx12div3>h1 {
+            font-size: 20px;
+            font-weight: 400;
+            color: black;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .bx12div2>h1 {
+            font-size: 30px;
+            font-weight: 900;
+            color: black;
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .bx14div1 {
+            height: 300px;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .bx2div1,
+        .bx4div1,
+        .bx5div1,
+        .bx6div1,
+        .bx10div1,
+        .bx13div1,
+        .bx8div1,
+        .bx9div1 {
+            height: 300px;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+        }
+
+        .bx2:hover {
+            .bx2div1 {
+                opacity: 1;
+            }
+        }
+
+        .bx4:hover {
+            .bx4div1 {
+                opacity: 1;
+            }
+        }
+
+        .bx5:hover {
+            .bx5div1 {
+                opacity: 1;
+            }
+        }
+
+        .bx6:hover {
+            .bx6div1 {
+                opacity: 1;
+            }
+        }
+
+        .bx10:hover {
+            .bx10div1 {
+                opacity: 1;
+            }
+        }
+
+        .bx13:hover {
+            .bx13div1 {
+                opacity: 1;
+            }
+        }
+
+        .bx8:hover {
+            .bx8div1 {
+                opacity: 1;
+            }
+        }
+
+        .bx9:hover {
+            .bx9div1 {
+                opacity: 1;
+            }
+        }
+
+
+
+        .bx14div2 {
+            height: auto;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #icon1 {
+            font-size: 50px;
+            color: rgb(216, 45, 214);
+        }
+
+        .bx11div1 {
+            height: 300px;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .bx11div2 {
+            height: auto;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .bx7div1 {
+            height: 300px;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: transparent;
+        }
+
+        .bx7div2 {
+            height: auto;
+            width: 80%;
+            margin: auto;
+        }
+
+        .bx7div3 {
+            height: auto;
+            width: 90%;
+            margin: auto;
+            margin-top: 20px;
+        }
+
+        .bx7div2>h1 {
+            font-size: 20px;
+            font-weight: 400;
+            color: white;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .bx14div2>h1 {
+            font-size: 50px;
+            font-weight: 900;
+            margin-top: 20px;
+            color: white;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .bx3div1 {
+            height: 300px;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .bx3div2 {
+            height: auto;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .bx3div2>h1 {
+            font-size: 50px;
+            width: 900;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: white;
+        }
+
+        .bx7div3>h1 {
+            font-size: 30px;
+            width: 900;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: white;
+        }
+
+        .bx11div2>h1 {
+            font-size: 50px;
+            width: 900;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: black;
+        }
+
+        .span {
+            color: rgb(172, 96, 255);
+            background-color: white;
+            padding-left: 5%;
+            padding-right: 5%;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            text-align: center;
+        }
+
+        .bx2div2,
+        .bx4div2,
+        .bx5div2,
+        .bx6div2,
+        .bx10div2,
+        .bx13div2,
+        .bx8div2,
+        .bx9div2 {
+            height: 80px;
+            width: 50%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+        .bx2div5 {
+            height: 60px;
+            width: 35%;
+            background-color: white;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .bx4div5,
+        .bx5div5,
+        .bx6div5,
+        .bx10div5,
+        .bx13div5 {
+            height: 60px;
+            width: 35%;
+            background-color: white;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .bx8div5,
+        .bx9div5 {
+            height: 60px;
+            width: 20%;
+            background-color: white;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .bx2::after,
+        .bx4::after,
+        .bx5::after,
+        .bx6::after,
+        .bx10::after,
+        .bx13::after,
+        .bx9::after {
+            content: "";
+            height: 80px;
+            width: 0;
+            background-color: rgb(255, 66, 124);
+            position: absolute;
+            top: 100px;
+            left: 0;
+            transition: all 0.5s linear;
+        }
+
+        .bx8::after {
+            content: "";
+            height: 80px;
+            width: 0;
+            background-color: rgb(255, 66, 124);
+            position: absolute;
+            top: 100px;
+            left: 0;
+            transition: all 0.5s linear;
+        }
+
+        .bx2:hover::after,
+        .bx4:hover::after,
+        .bx5:hover::after,
+        .bx6:hover::after,
+        .bx10:hover::after,
+        .bx13:hover::after,
+        .bx8:hover::after,
+        .bx9:hover::after {
+            width: 50%;
+        }
+
+        .bx2div6 {
+            height: 60px;
+            width: 35%;
+            background-color: white;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .bx4div6,
+        .bx5div6,
+        .bx6div6,
+        .bx10div6,
+        .bx13div6 {
+            height: 60px;
+            width: 35%;
+            background-color: white;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .bx8div6,
+        .bx9div6 {
+            height: 60px;
+            width: 20%;
+            background-color: white;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
+        }
+
+        .bx2::before,
+        .bx4::before,
+        .bx5::before,
+        .bx6::before,
+        .bx10::before,
+        .bx13::before,
+        .bx8::before,
+        .bx9::before {
+            content: "";
+            height: 80px;
+            width: 0;
+            background-color: black;
+            position: absolute;
+            top: 100px;
+            right: 0;
+            transition: all 0.5s linear;
+            z-index: 1;
+        }
+
+        .bx2:hover::before,
+        .bx4:hover::before,
+        .bx5:hover::before,
+        .bx6:hover::before,
+        .bx10:hover::before,
+        .bx13:hover::before,
+        .bx8:hover::before,
+        .bx9:hover::before {
+            width: 50%;
+        }
+
+        #icon2 {
+            font-size: 20px;
+            color: rgb(255, 66, 124);
+        }
+
+        .image2 {
+            height: 100%;
+            width: 100%;
+            transition: all 0.5s linear;
+        }
+
+        .bg {
+            height: 300px;
+            width: 100%;
+            background-color: rgb(244, 249, 255);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .div-1 {
+            height: auto;
+            width: 30%;
+        }
+
+        .div-2 {
+            height: auto;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .div-3 {
+            height: auto;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .div-3>h1 {
+            font-size: 15px;
+            font-weight: 400;
+            color: black;
+            font-family: sans-serif;
+        }
+
+        .div-4 {
+            height: auto;
+            width: 100%;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /*/////////////////////////////////////////////////////////////////////////////////////////*/
+        @media screen and (max-width:1500px) {
+            .bx3 {
+                grid-row: 2/2;
+            }
+
+            .bx5 {
+                grid-column: 1/2;
+            }
+
+            .bx8 {
+                grid-column: 1/3;
+            }
+
+            .bx7 {
+                grid-column: 5/4;
+                grid-row: 4/4;
+                grid-row: 4/5;
+            }
+
+            .bx4 {
+                grid-row: 2/3;
+                grid-row: 3/2;
+                grid-column: 3/4;
+                grid-row: 3/3;
+            }
+
+            .bx12 {
+                grid-column: 1/3;
+                grid-column: 3/5;
+
+            }
+
+            .bx10 {
+                grid-column: 4/4;
+                grid-row: 5/5;
+
+            }
+
+            .bx9 {
+                grid-column: 2/4;
+
+            }
+
+            .bx7 {
+                grid-column: 3/4;
+            }
+
+            .bx10 {
+                grid-column: 1/2;
+            }
+
+            .bx13 {
+                grid-column: 1/2;
+            }
+
+            .bx9 {
+                grid-column: 3/5;
+            }
+
+            .bx9 {
+                grid-column: 2/4;
+            }
+
+            .bx14 {
+                grid-column: 3/4;
+            }
+
+            .bx11 {
+                grid-column: 2/3;
+            }
+
+            .bx14 {
+                grid-column: 3/4;
+                grid-column: 1/2;
+                grid-row: 6/6;
+
+            }
+
+            .bx12 {
+                grid-column: 2/4;
+            }
+
+            .bx13 {
+                grid-column: 3/4;
+                grid-row: 6/6;
+            }
+
+            .bx11div2>h1 {
+                text-align: center;
+            }
+
+        }
+
+        @media screen and (max-width:900px) {
+            .div3>h1 {
+                font-size: 30px;
+            }
+
+            .bx1 {
+                grid-row: 1/2;
+                grid-column: 1/3;
+            }
+
+            .div2 {
+                margin-top: 130px;
+            }
+
+            .button {
+                width: 70%;
+            }
+
+            .bx2 {
+                grid-row: 3/2;
+                grid-column: 1/3;
+            }
+
+            .bx3 {
+                grid-column: 1/3;
+                grid-row: 3/3;
+            }
+
+            .bx4 {
+                grid-column: 1/3;
+                grid-row: 4/4;
+            }
+
+            .bx5 {
+                grid-column: 1/3;
+                grid-row: 5/5;
+            }
+
+            .bx6 {
+                grid-column: 1/3;
+                grid-row: 6/6;
+            }
+
+            .bx7 {
+                grid-column: 1/3;
+                grid-row: 7/7;
+            }
+
+            .bx8 {
+                grid-column: 1/3;
+                grid-row: 8/8;
+            }
+
+            .bx10 {
+                grid-column: 1/3;
+                grid-row: 9/9;
+            }
+
+            .bx9 {
+                grid-column: 1/3;
+                grid-row: 10/10;
+            }
+
+            .bx11 {
+                grid-column: 1/3;
+                grid-row: 11/11;
+            }
+
+            .bx13 {
+                grid-column: 1/3;
+                grid-row: 12/12;
+            }
+
+            .bx14 {
+                grid-column: 1/3;
+                grid-row: 13/13;
+            }
+
+            .bx12 {
+                grid-column: 1/5;
+                grid-row: 14/14;
+            }
+
+            .nav-bar {
+                height: 100px;
+                width: 100%;
+                border: solid;
+                display: grid;
+                grid-template-columns: 20% 20% 20% 20% 20%;
+                grid-template-rows: 100px 100px 100px 100px 100px;
+
+            }
+
+            .img {
+                height: 70%;
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width:600px) {
+            #icon {
+                display: none;
+            }
+
+            .box1 {
+                grid-column: 1/3;
+            }
+
+            .box2 {
+                display: none;
+            }
+
+            .box5 {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .bx1,
+            .bx2,
+            .bx3,
+            .bx4,
+            .bx5,
+            .bx6,
+            .bx7,
+            .bx8,
+            .bx9,
+            .bx10,
+            .bx11,
+            .bx13,
+            .bx14 {
+                grid-column: 1/5;
+            }
+
+            .bx12div1 {
+                background-color: transparent;
+            }
+
+            .bx12div2>h1 {
+                display: none;
+            }
+
+            .bx12div3 {
+                margin-top: 200px;
+            }
+
+            .bx12div3>h1 {
+                background-color: white;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <main class="main">
+        <nav class="nav-bar">
+            <div class="box box1">
+                <img class="img" src="./footer-logo (1).png" alt="">
+            </div>
+            <div class="box box2"></div>
+            <div class="box box3"></div>
+            <div class="box box4"></div>
+            <div class="box box5">
+                <i id="icon-1" class="fa-solid fa-bars"></i>
+                <i id="icon" class="fa-brands fa-facebook-f"></i>
+                <i id="icon" class="fa-brands fa-twitter"></i>
+                <i id="icon" class="fa-brands fa-google-plus-g"></i>
+                <i id="icon" class="fa-brands fa-pinterest-p"></i>
+            </div>
+        </nav>
+        <section class="section">
+            <div class="boxes bx1">
+                <img class="image-1" src="./1.jpg" alt="">
+                <div class="div1">
+                    <div class="div2">
+                        <div class="div3">
+                            <h1>Paper Lost Boat</h1>
+                        </div>
+                        <button class="button">READ MORE +</button>
+                    </div>
+                    <div class="div4"></div>
+                    <div class="div5"></div>
+                    <div class="div6"></div>
+                    <div class="div7"></div>
+
+                </div>
+            </div>
+            <div class="boxes bx2">
+                <img class="image2" src="./2.jpg" alt="">
+                <div class="bx2div1">
+                    <div class="bx2div2">
+                        <div class="bx2div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx2div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx3">
+                <img class="image3" src="./3.jpg" alt="">
+                <div class="bx3div1">
+                    <div class="bx3div2">
+                        <h1>About Us</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx4">
+                <img class="image3" src="./4.jpg" alt="">
+                <div class="bx4div1">
+                    <div class="bx4div2">
+                        <div class="bx4div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx4div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx5">
+                <img class="image3" src="./5.jpg" alt="">
+                <div class="bx5div1">
+                    <div class="bx5div2">
+                        <div class="bx5div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx5div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx6">
+                <img class="image3" src="./6.jpg" alt="">
+                <div class="bx6div1">
+                    <div class="bx6div2">
+                        <div class="bx6div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx6div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx7">
+                <img class="image" src="./7.jpg" alt="">
+                <div class="bx7div1">
+                    <div class="bx7div2">
+                        <h1>We Are Branding</h1>
+                    </div>
+                    <div class="bx7div3">
+                        <h1><span class="span">C</span> heck out all my awesome art work.Our Amazing Portfolio
+                            Capitalize on low the hanging fruit to tify </h1>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx8">
+                <img class="image-3" src="./8.jpg" alt="">
+                <div class="bx8div1">
+                    <div class="bx8div2">
+                        <div class="bx8div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx8div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx9">
+                <img class="image-3" src="./10.jpg" alt="">
+                <div class="bx9div1">
+                    <div class="bx9div2">
+                        <div class="bx9div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx9div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx10">
+                <img class="image3" src="./9.jpg" alt="">
+                <div class="bx10div1">
+                    <div class="bx10div2">
+                        <div class="bx10div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx10div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx11">
+                <img class="image" src="./11.jpg" alt="">
+                <div class="bx11div1">
+                    <div class="bx11div2">
+                        <h1>Meet Team</h1>
+                        <button class="button1">SEE TEAM +</button>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx12">
+                <img class="image" src="./14.jpg" alt="">
+                <div class="bx12div1">
+                    <div class="bx12div2">
+                        <h1>Leverage agile frameworks to the
+                            provide a robust synopsis for high</h1>
+                    </div>
+                    <div class="bx12div3">
+                        <h1>-; John Doue</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx13">
+                <img class="image3" src="./12.jpg" alt="">
+                <div class="bx13div1">
+                    <div class="bx13div2">
+                        <div class="bx13div5">
+                            <i id="icon2" class="fa-solid fa-link"></i>
+                        </div>
+                        <div class="bx13div6">
+                            <i id="icon2" class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="boxes bx14">
+                <img class="image" src="./13.jpg" alt="">
+                <div class="bx14div1">
+                    <div class="bx14div2">
+                        <i id="icon1" class="fa-solid fa-phone"></i>
+                        <h1>Contact</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="bg">
+        <div class="div-1">
+            <div class="div-2">
+                <img src="./footer-logo (1).png" alt="">
+            </div>
+            <div class="div-3">
+                <h1>© Copyright 2019 Limerick. All Rights Reserved</h1>
+            </div>
+            <div class="div-4">
+                <i id="icon" class="fa-brands fa-facebook-f"></i>
+                <i id="icon" class="fa-brands fa-twitter"></i>
+                <i id="icon" class="fa-brands fa-google-plus-g"></i>
+                <i id="icon" class="fa-brands fa-pinterest-p"></i>
+                <i id="icon" class="fa-solid fa-globe"></i>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
